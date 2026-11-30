@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyanendra Sarswati | Cybersecurity &amp; SOC Analyst Portfolio</title>
+<meta name="description" content="Portfolio of Gyanendra Sarswati - aspiring SOC Analyst, cybersecurity enthusiast and web developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="matrix" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#home" class="logo">&gt;_ gyanendra<span>.sec</span></a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="mono prompt">$ whoami</p>
+    <h1>Hi, I'm <span class="glow">Gyanendra Sarswati</span></h1>
+    <h2>Cybersecurity Enthusiast | Aspiring SOC Analyst | Web Developer</h2>
+    <div class="terminal glass">
+      <div class="dots"><i></i><i></i><i></i></div>
+      <p class="mono"><span id="typed"></span><span class="cursor">▍</span></p>
+    </div>
+    <p class="intro">I am a Computer Science Engineering student passionate about cybersecurity, security operations, network defense, and web technologies. I am continuously developing my practical skills through hands-on labs, security projects, and real-world learning.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View My Projects</a>
+      <a class="btn" href="assets/resume/Gyanendra-Sarswati-Resume.pdf" download>Download Resume</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+  </div>
+  <div class="photo-wrap">
+    <div class="photo">
+      <img id="profileImg" src="assets/images/profile.jpg" alt="Gyanendra Sarswati">
+      <div class="placeholder" id="photoPlaceholder"><span>GS</span><small>Click "Add Photo" below</small></div>
+    </div>
+    <div class="photo-tools">
+      <input type="file" id="photoInput" accept="image/*" hidden>
+      <button class="btn small" type="button" id="photoBtn">Add / Change Photo</button>
+      <button class="btn small" type="button" id="photoReset" hidden>Remove</button>
+      <p class="note mono" id="photoNote">// Preview is saved in this browser only. For everyone to see it, save the photo as assets/images/profile.jpg</p>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+
+<section id="about">
+  <h2 class="title"><span>01.</span> About Me</h2>
+  <div class="glass about">
+    <p>I'm a final-year B.Tech Computer Science and Engineering student at Ganga Institute of Technology and Management, working towards a career as a SOC Analyst. I enjoy understanding how attacks look from the defender's side and how to detect, investigate and respond to them.</p>
+    <ul class="chips">
+      <li>Security Operations Center (SOC)</li><li>Blue Team &amp; Defensive Security</li>
+      <li>Log Monitoring &amp; Analysis</li><li>Threat Detection</li>
+      <li>Incident Investigation</li><li>Network Security</li>
+      <li>Web Security</li><li>Continuous Learning</li>
+    </ul>
+    <p>I am an early-career learner: my experience comes from labs, simulations and personal projects, and I'm actively looking for internship and entry-level opportunities.</p>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="title"><span>02.</span> Technical Skills</h2>
+  <div class="grid">
+    <article class="card glass"><div class="ic">🛡️</div><h3>Cybersecurity</h3><ul><li>SOC Monitoring</li><li>Alert Analysis</li><li>Incident Investigation</li><li>Log Analysis</li><li>Network Security</li><li>Web Security</li></ul></article>
+    <article class="card glass"><div class="ic">🌐</div><h3>Networking</h3><ul><li>TCP/IP</li><li>DNS</li><li>HTTP/HTTPS</li></ul></article>
+    <article class="card glass"><div class="ic">🖥️</div><h3>Operating Systems</h3><ul><li>Windows</li><li>Linux</li></ul></article>
+    <article class="card glass"><div class="ic">🔧</div><h3>Tools</h3><ul><li>Wireshark</li><li>Nmap</li><li>Windows Event Viewer</li></ul></article>
+    <article class="card glass"><div class="ic">🐍</div><h3>Programming</h3><ul><li>Python</li></ul></article>
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="title"><span>03.</span> Projects</h2>
+  <div class="grid">
+    <article class="card glass">
+      <h3>HTTP Security Analyzer</h3>
+      <p>Python-based tool that analyzes HTTP security headers, HTTPS status and redirects, shows server details and generates security reports.</p>
+      <p class="tags mono">Python · HTTP/HTTPS · Security Headers</p>
+      <a class="btn small" href="https://github.com/gyanendra-cyber/http-security-analyzer" target="_blank" rel="noopener">GitHub</a>
+    </article>
+    <article class="card glass">
+      <h3>Subdomain Enumerator</h3>
+      <p>A Python tool for subdomain discovery with DNS resolution, HTTP/HTTPS status checking and reporting.</p>
+      <p class="tags mono">Python · DNS · HTTP/HTTPS · Recon</p>
+      <a class="btn small" href="https://github.com/gyanendra-cyber/subdomain-enumerator-tool" target="_blank" rel="noopener">GitHub</a>
+    </article>
+    <article class="card glass">
+      <h3>Port Scanner</h3>
+      <p>A multithreaded TCP port scanner with service detection and JSON/CSV/TXT reporting.</p>
+      <p class="tags mono">Python · TCP/IP · Multithreading</p>
+      <a class="btn small" href="https://github.com/gyanendra-cyber/port-scanner-pro" target="_blank" rel="noopener">GitHub</a>
+    </article>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="title"><span>04.</span> Education</h2>
+  <div class="timeline">
+    <div class="tl glass"><span class="mono">4th Year | Currently Pursuing</span><h3>B.Tech – Computer Science and Engineering</h3><p>Ganga Institute of Technology and Management</p></div>
+    <div class="tl glass"><span class="mono">Senior Secondary (CBSE)</span><h3>Class 12th – 68%</h3><p>Shanti Niketan Senior Secondary School</p></div>
+    <div class="tl glass"><span class="mono">Secondary (CBSE)</span><h3>Class 10th – 73%</h3><p>Shanti Niketan Senior Secondary School</p></div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2 class="title"><span>05.</span> Certifications</h2>
+  <div class="grid">
+    <article class="card glass">
+      <div class="ic">🏅</div>
+      <h3>Cybersecurity Analyst Job Simulation</h3>
+      <p>Tata (via Forage) &middot; August 16, 2026</p>
+      <p class="tags mono">Identity &amp; Access Management (IAM) &middot; IAM strategy &middot; Platform integration</p>
+      <div class="btns">
+        <button class="btn small view-cert" type="button" data-img="assets/certificates/tata-cybersecurity-analyst.png" data-title="Cybersecurity Analyst Job Simulation">View Certificate</button>
+        <a class="btn small" href="assets/certificates/tata-cybersecurity-analyst.pdf" download>Download PDF</a>
+      </div>
+    </article>
+    <article class="card glass">
+      <div class="ic">🏅</div>
+      <h3>Shields Up: Cybersecurity Job Simulation</h3>
+      <p>AIG (via Forage) &middot; August 14, 2026</p>
+      <p class="tags mono">Zero-day vulnerability response &middot; Ransomware bypass (technical)</p>
+      <div class="btns">
+        <button class="btn small view-cert" type="button" data-img="assets/certificates/aig-shields-up.png" data-title="Shields Up: Cybersecurity Job Simulation">View Certificate</button>
+        <a class="btn small" href="assets/certificates/aig-shields-up.pdf" download>Download PDF</a>
+      </div>
+    </article>
+    <article class="card glass">
+      <div class="ic">🏅</div>
+      <h3>Cybersecurity Job Simulation</h3>
+      <p>Mastercard (via Forage) &middot; August 14, 2026</p>
+      <p class="tags mono">Phishing email simulation design &middot; Interpreting results</p>
+      <div class="btns">
+        <button class="btn small view-cert" type="button" data-img="assets/certificates/mastercard-cybersecurity.png" data-title="Cybersecurity Job Simulation">View Certificate</button>
+        <a class="btn small" href="assets/certificates/mastercard-cybersecurity.pdf" download>Download PDF</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="resume">
+  <h2 class="title"><span>06.</span> Resume</h2>
+  <div class="glass center">
+    <p>Get a detailed overview of my education, skills and projects.</p>
+    <div class="btns">
+      <a class="btn primary" href="assets/resume/Gyanendra-Sarswati-Resume.pdf" target="_blank" rel="noopener">View Resume</a>
+      <a class="btn" href="assets/resume/Gyanendra-Sarswati-Resume.pdf" download>Download Resume</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title"><span>07.</span> Contact</h2>
+  <div class="contact">
+    <div class="glass">
+      <p>📧 <a href="mailto:gyanendrasarswati@gmail.com">gyanendrasarswati@gmail.com</a></p>
+      <p>📞 <a href="tel:+919153485217">+91 9153485217</a></p>
+      <div class="btns">
+        <a class="btn primary small" href="mailto:gyanendrasarswati@gmail.com">Email Me</a>
+        <a class="btn small" href="tel:+919153485217">Call Me</a>
+        <a class="btn small" href="https://github.com/gyanendra-cyber" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn small" href="https://linkedin.com/in/gyanendra-sarswati-201045412" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <form class="glass" id="form" novalidate>
+      <input type="text" id="name" placeholder="Your name" required>
+      <input type="email" id="email" placeholder="Your email" required>
+      <textarea id="msg" rows="4" placeholder="Your message" required></textarea>
+      <button class="btn primary" type="submit">Send Message</button>
+      <p class="note mono" id="formNote">// Frontend-only demo: this form does not send messages. Please use the Email button instead.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<div class="modal" id="certModal" role="dialog" aria-modal="true" aria-label="Certificate">
+  <div class="modal-box glass">
+    <button class="modal-close" id="certClose" aria-label="Close">&times;</button>
+    <img id="certImg" src="" alt="Certificate">
+    <p class="mono note" id="certMissing" hidden>// Certificate image not found in assets/certificates/</p>
+  </div>
+</div>
+
+<footer>
+  <p class="glow">Gyanendra Sarswati</p>
+  <p class="mono">Cybersecurity | SOC Analyst | Web Developer</p>
+  <p><a href="https://github.com/gyanendra-cyber" target="_blank" rel="noopener">GitHub</a> · <a href="https://linkedin.com/in/gyanendra-sarswati-201045412" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p class="mono small">© <span id="year"></span> Gyanendra Sarswati. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
